@@ -1,0 +1,20 @@
+# How this appears on Learn, the Wunderkammer Labs learning library. Change it here, not in Learn.
+title: AI Policy Labs
+description: Draft an AI-use policy for your classroom, department or lab. You work through the key issues,
+  gather feedback from colleagues, and finish with a template that others can adapt.
+topics:
+  - ai-practice
+tools:
+  - Microsoft Copilot
+  - Excel
+  - Microsoft Teams
+difficulty: Advanced
+duration: About 2 hours
+needs: A school or work Microsoft 365 account with Copilot, and sample AI policies or guidelines.
+license:
+  name: MIT
+  path: LICENSE
+attachments:
+  - path: deliverables/REFLECTION.md
+    page: README.md
+    label: Reflection template
