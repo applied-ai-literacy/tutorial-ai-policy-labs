@@ -13,7 +13,7 @@ By the end, you’ll have a working draft of an AI-use and integrity policy read
 - Use **Copilot for Microsoft 365** to draft and refine AI-use policies.  
 - Evaluate equity, accessibility, and transparency in policy language.  
 - Design open, remixable templates that others can adapt responsibly.  
-- Reflect on policy decisions and ethical implications in `/deliverables/REFLECTION.md`.
+- Reflect on policy decisions and ethical implications in [`/deliverables/REFLECTION.md`](deliverables/REFLECTION.md).
 
 ## Tools You’ll Use
 - **Copilot for Microsoft Word** – to draft and iterate on policy text.  
@@ -91,10 +91,10 @@ By the end, you’ll have a working draft of an AI-use and integrity policy read
 - **Formatting issues?** Apply Word’s “Styles” tool for consistent section headings.  
 
 ## Deliverable Checklist
-- [x] AI-use policy drafted in Microsoft Word.  
-- [x] Summary analysis completed in Excel Copilot.  
-- [x] Feedback integrated from Teams collaboration.  
-- [x] Reflection documented in `/deliverables/REFLECTION.md`.  
+- [ ] AI-use policy drafted in Microsoft Word.  
+- [ ] Summary analysis completed in Excel Copilot.  
+- [ ] Feedback integrated from Teams collaboration.  
+- [ ] Reflection documented in `/deliverables/REFLECTION.md`.  
 
 © 2025 Ethan Watrall. Licensed under the MIT License.  
 Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
