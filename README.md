@@ -5,6 +5,8 @@
 
 *Accessibility verified: screen-reader friendly, plain-language compliant*
 
+Built as part of the [Applied AI Innovation and Research Enablement (AIRE) program](https://github.com/aire-program).
+
 Artificial intelligence is transforming classrooms, research labs, and workplaces—but responsible use depends on clear and equitable policies.  
 This tutorial guides you in creating transparent, inclusive, and remixable AI-use policies using **Copilot for Microsoft 365**. You’ll draft and refine guidelines that balance innovation with integrity, ensuring equitable access and trust in AI-assisted teaching and research.  
 By the end, you’ll have a working draft of an AI-use and integrity policy ready to adapt for your classroom, department, or lab.
@@ -96,5 +98,4 @@ By the end, you’ll have a working draft of an AI-use and integrity policy read
 - [ ] Feedback integrated from Teams collaboration.  
 - [ ] Reflection documented in `/deliverables/REFLECTION.md`.  
 
-© 2025 Ethan Watrall. Licensed under the MIT License.  
-Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
+© 2025 Ethan Watrall. Licensed under the MIT License.
