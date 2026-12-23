@@ -23,7 +23,8 @@ By the end, you’ll have a working draft of an AI-use and integrity policy read
 - **Copilot for Microsoft Teams** – to collect stakeholder feedback and collaborate on revisions.  
 
 ## Prerequisites
-- A Microsoft 365 Education or institutional account with Copilot enabled.  
+- A Microsoft 365 Education or institutional account.  
+- **If you don’t see Copilot in Word, Excel, or Teams:** it depends on your Microsoft 365 license. You can paste your text or table into [Copilot Chat](https://copilot.cloud.microsoft) and use the same prompts.  
 - Access to sample policies, institutional guidelines, or frameworks for AI ethics.  
 - Basic familiarity with academic or research policy structures.  
 
